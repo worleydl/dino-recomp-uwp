@@ -11,6 +11,10 @@
 #include <Windows.h>
 #endif
 
+#ifdef _UWP
+#include <SDL_main.h>
+#endif
+
 #include "input/input.hpp"
 #include "input/controls.hpp"
 #include "renderer/renderer.hpp"
